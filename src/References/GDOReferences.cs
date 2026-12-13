@@ -128,6 +128,20 @@ namespace KitchenLib.References
 
 		public static int Plant => (int)_ApplianceReferences.Plant;
 
+		public static int RefinedBouquet => (int)_ApplianceReferences.RefinedBouquet;
+
+		public static int RefinedClock => (int)_ApplianceReferences.RefinedClock;
+
+		public static int RefinedLamp => (int)_ApplianceReferences.RefinedLamp;
+
+		public static int RefinedPainting1 => (int)_ApplianceReferences.RefinedPainting1;
+
+		public static int RefinedPainting2 => (int)_ApplianceReferences.RefinedPainting2;
+
+		public static int RefinedSideboard => (int)_ApplianceReferences.RefinedSideboard;
+
+		public static int RefinedStatue => (int)_ApplianceReferences.RefinedStatue;
+
 		public static int Rug => (int)_ApplianceReferences.Rug;
 
 		public static int BeerTap => (int)_ApplianceReferences.BeerTap;
@@ -415,6 +429,8 @@ namespace KitchenLib.References
 		public static int ShoeRackWorkBoots => (int)_ApplianceReferences.ShoeRackWorkBoots;
 
 		public static int TrayStand => (int)_ApplianceReferences.TrayStand;
+
+		public static int UptonWheelieBin => (int)_ApplianceReferences.UptonWheelieBin;
 
 		public static int DishWasher => (int)_ApplianceReferences.DishWasher;
 
@@ -758,6 +774,52 @@ namespace KitchenLib.References
 
 		public static int xServiceCounter => (int)_ApplianceReferences.xServiceCounter;
 
+		public static int BatBuntingDecoration => (int)_ApplianceReferences.BatBuntingDecoration;
+
+		public static int GhostBuntingDecoration => (int)_ApplianceReferences.GhostBuntingDecoration;
+
+		public static int PumpkinBuntingDecoration => (int)_ApplianceReferences.PumpkinBuntingDecoration;
+
+		public static int WallCandleDecoration => (int)_ApplianceReferences.WallCandleDecoration;
+
+		public static int WitchBroomDecoration => (int)_ApplianceReferences.WitchBroomDecoration;
+
+		public static int SourceRoastingTray => (int)_ApplianceReferences.SourceRoastingTray;
+
+		public static int SourceBeef => (int)_ApplianceReferences.SourceBeef;
+
+		public static int SourceBrusselSprouts => (int)_ApplianceReferences.SourceBrusselSprouts;
+
+		public static int SourceGravyBoats => (int)_ApplianceReferences.SourceGravyBoats;
+
+		public static int SourceHorseradish => (int)_ApplianceReferences.SourceHorseradish;
+
+		public static int SourceParsnips => (int)_ApplianceReferences.SourceParsnips;
+
+		public static int SourcePear => (int)_ApplianceReferences.SourcePear;
+
+		public static int SourceTreacleTins => (int)_ApplianceReferences.SourceTreacleTins;
+
+		public static int ForceUptonDiningFloor => (int)_ApplianceReferences.ForceUptonDiningFloor;
+
+		public static int ForceUptonDiningWall => (int)_ApplianceReferences.ForceUptonDiningWall;
+
+		public static int ForceUptonKitchenFloor => (int)_ApplianceReferences.ForceUptonKitchenFloor;
+
+		public static int ForceUptonKitchenWall => (int)_ApplianceReferences.ForceUptonKitchenWall;
+
+		public static int ForceUptonUnassignedFloor => (int)_ApplianceReferences.ForceUptonUnassignedFloor;
+
+		public static int ForceUptonUnassignedWall => (int)_ApplianceReferences.ForceUptonUnassignedWall;
+
+		public static int UptonHallwayStreetPiece => (int)_ApplianceReferences.UptonHallwayStreetPiece;
+
+		public static int UptonWallPieceHalf => (int)_ApplianceReferences.UptonWallPieceHalf;
+
+		public static int UptonWallPiece => (int)_ApplianceReferences.UptonWallPiece;
+
+		public static int UptonRug => (int)_ApplianceReferences.UptonRug;
+
 		public static int AdvancedBuildLoadoutCraneInGame => (int)_ApplianceReferences.AdvancedBuildLoadoutCraneInGame;
 
 		public static int AdvancedBuildLoadoutCrane => (int)_ApplianceReferences.AdvancedBuildLoadoutCrane;
@@ -1032,6 +1094,20 @@ namespace KitchenLib.References
 		Painting = 668664567,
 
 		Plant = 756364626,
+
+		RefinedBouquet = -40629526,
+
+		RefinedClock = 1507185562,
+
+		RefinedLamp = 521450265,
+
+		RefinedPainting1 = -581366181,
+
+		RefinedPainting2 = -1630048742,
+
+		RefinedSideboard = 1747642978,
+
+		RefinedStatue = 356727876,
 
 		Rug = -648349801,
 
@@ -1320,6 +1396,8 @@ namespace KitchenLib.References
 		ShoeRackWorkBoots = 230848637,
 
 		TrayStand = 1129858275,
+
+		UptonWheelieBin = -1820456456,
 
 		DishWasher = -823922901,
 
@@ -1663,6 +1741,52 @@ namespace KitchenLib.References
 
 		xServiceCounter = 638034870,
 
+		BatBuntingDecoration = -726518258,
+
+		GhostBuntingDecoration = 1421565118,
+
+		PumpkinBuntingDecoration = 1982723607,
+
+		WallCandleDecoration = 898862607,
+
+		WitchBroomDecoration = 1974518256,
+
+		SourceRoastingTray = -24460348,
+
+		SourceBeef = 1043887807,
+
+		SourceBrusselSprouts = -201912116,
+
+		SourceGravyBoats = -947924550,
+
+		SourceHorseradish = -1566800806,
+
+		SourceParsnips = -760735962,
+
+		SourcePear = -1727691416,
+
+		SourceTreacleTins = -546749992,
+
+		ForceUptonDiningFloor = -859630709,
+
+		ForceUptonDiningWall = 1148664894,
+
+		ForceUptonKitchenFloor = 1062647637,
+
+		ForceUptonKitchenWall = -971691664,
+
+		ForceUptonUnassignedFloor = -982361382,
+
+		ForceUptonUnassignedWall = -611369939,
+
+		UptonHallwayStreetPiece = 1404632583,
+
+		UptonWallPieceHalf = -116691216,
+
+		UptonWallPiece = -48307794,
+
+		UptonRug = -435281961,
+
 		AdvancedBuildLoadoutCraneInGame = -364231730,
 
 		AdvancedBuildLoadoutCrane = -121110359,
@@ -1826,6 +1950,8 @@ namespace KitchenLib.References
 
 		public static int WitchCardPack => (int)_CompositeUnlockPackReferences.WitchCardPack;
 
+		public static int UptonCardPack => (int)_CompositeUnlockPackReferences.UptonCardPack;
+
 		public static int DefaultCompositePack => (int)_CompositeUnlockPackReferences.DefaultCompositePack;
 
 		public static int HalloweenPack => (int)_CompositeUnlockPackReferences.HalloweenPack;
@@ -1848,6 +1974,8 @@ namespace KitchenLib.References
 		JunePack = 1774091848,
 
 		WitchCardPack = -37697044,
+
+		UptonCardPack = 2029293964,
 
 		DefaultCompositePack = -2020288853,
 
@@ -1942,6 +2070,24 @@ namespace KitchenLib.References
 
 		public static int WallpaperHearts => (int)_DecorReferences.WallpaperHearts;
 
+		public static int FloorHerringboneTile => (int)_DecorReferences.FloorHerringboneTile;
+
+		public static int FloorHerringbone => (int)_DecorReferences.FloorHerringbone;
+
+		public static int FloorLargeStoneTile => (int)_DecorReferences.FloorLargeStoneTile;
+
+		public static int FloorPoshCarpet => (int)_DecorReferences.FloorPoshCarpet;
+
+		public static int WallpaperDamaskBlue => (int)_DecorReferences.WallpaperDamaskBlue;
+
+		public static int WallpaperDamask => (int)_DecorReferences.WallpaperDamask;
+
+		public static int WallpaperKitchenTileBlue => (int)_DecorReferences.WallpaperKitchenTileBlue;
+
+		public static int WallpaperKitchenTileGreen => (int)_DecorReferences.WallpaperKitchenTileGreen;
+
+		public static int WallpaperWoodPanelling => (int)_DecorReferences.WallpaperWoodPanelling;
+
 	}
 	public enum _DecorReferences
 	{
@@ -2022,6 +2168,24 @@ namespace KitchenLib.References
 		WallpaperHeartsIcons = 770196872,
 
 		WallpaperHearts = -98508441,
+
+		FloorHerringboneTile = -185628593,
+
+		FloorHerringbone = -381517346,
+
+		FloorLargeStoneTile = -299171780,
+
+		FloorPoshCarpet = 1000936487,
+
+		WallpaperDamaskBlue = -1271336353,
+
+		WallpaperDamask = -1841570741,
+
+		WallpaperKitchenTileBlue = -823351571,
+
+		WallpaperKitchenTileGreen = -2132156998,
+
+		WallpaperWoodPanelling = -24699042,
 
 	}
 	public static class DishReferences
@@ -2227,6 +2391,26 @@ namespace KitchenLib.References
 		public static int PomodoroExtraStarch => (int)_DishReferences.PomodoroExtraStarch;
 
 		public static int PomodoroTraditional => (int)_DishReferences.PomodoroTraditional;
+
+		public static int BeefWellingtonBase => (int)_DishReferences.BeefWellingtonBase;
+
+		public static int BrusselSproutsSide => (int)_DishReferences.BrusselSproutsSide;
+
+		public static int ExtraGravyExtra => (int)_DishReferences.ExtraGravyExtra;
+
+		public static int HorseradishExtra => (int)_DishReferences.HorseradishExtra;
+
+		public static int ParsnipSoup => (int)_DishReferences.ParsnipSoup;
+
+		public static int ParsnipsSide => (int)_DishReferences.ParsnipsSide;
+
+		public static int PoachedPearDessert => (int)_DishReferences.PoachedPearDessert;
+
+		public static int StickyToffeePuddingDessert => (int)_DishReferences.StickyToffeePuddingDessert;
+
+		public static int StrawberryTrifleDessert => (int)_DishReferences.StrawberryTrifleDessert;
+
+		public static int YorkshirePuddingSide => (int)_DishReferences.YorkshirePuddingSide;
 
 		public static int FajitaBellPepper => (int)_DishReferences.FajitaBellPepper;
 
@@ -2486,6 +2670,26 @@ namespace KitchenLib.References
 		PomodoroExtraStarch = -1974675533,
 
 		PomodoroTraditional = 1411587046,
+
+		BeefWellingtonBase = 330865089,
+
+		BrusselSproutsSide = 509698083,
+
+		ExtraGravyExtra = 50572378,
+
+		HorseradishExtra = -154288300,
+
+		ParsnipSoup = -748153238,
+
+		ParsnipsSide = 489625163,
+
+		PoachedPearDessert = 527730590,
+
+		StickyToffeePuddingDessert = 1949143515,
+
+		StrawberryTrifleDessert = 284612652,
+
+		YorkshirePuddingSide = 1993353331,
 
 		FajitaBellPepper = -823626125,
 
@@ -3394,6 +3598,132 @@ namespace KitchenLib.References
 
 		public static int SpaghettiUncooked => (int)_ItemReferences.SpaghettiUncooked;
 
+		public static int BeefCooked => (int)_ItemReferences.BeefCooked;
+
+		public static int BeefRaw => (int)_ItemReferences.BeefRaw;
+
+		public static int BeefWellingtonCooked => (int)_ItemReferences.BeefWellingtonCooked;
+
+		public static int BeefWellingtonPlated => (int)_ItemReferences.BeefWellingtonPlated;
+
+		public static int BeefWellingtonPortion => (int)_ItemReferences.BeefWellingtonPortion;
+
+		public static int BeefWellingtonUncooked => (int)_ItemReferences.BeefWellingtonUncooked;
+
+		public static int BeefWellingtonUnkneaded => (int)_ItemReferences.BeefWellingtonUnkneaded;
+
+		public static int BrusselSproutsChopped => (int)_ItemReferences.BrusselSproutsChopped;
+
+		public static int BrusselSproutsCooked => (int)_ItemReferences.BrusselSproutsCooked;
+
+		public static int BrusselSproutsRaw => (int)_ItemReferences.BrusselSproutsRaw;
+
+		public static int GravyBoatEmpty => (int)_ItemReferences.GravyBoatEmpty;
+
+		public static int GravyBoatFilled => (int)_ItemReferences.GravyBoatFilled;
+
+		public static int HorseradishChopped => (int)_ItemReferences.HorseradishChopped;
+
+		public static int HorseradishRaw => (int)_ItemReferences.HorseradishRaw;
+
+		public static int ParsnipsChopped => (int)_ItemReferences.ParsnipsChopped;
+
+		public static int ParsnipsCooked => (int)_ItemReferences.ParsnipsCooked;
+
+		public static int ParsnipsRaw => (int)_ItemReferences.ParsnipsRaw;
+
+		public static int PastryBowlMixed => (int)_ItemReferences.PastryBowlMixed;
+
+		public static int PastryBowlUnmixed => (int)_ItemReferences.PastryBowlUnmixed;
+
+		public static int PastryDoughMushroom => (int)_ItemReferences.PastryDoughMushroom;
+
+		public static int PastryDoughKneaded => (int)_ItemReferences.PastryDoughKneaded;
+
+		public static int PastryDough => (int)_ItemReferences.PastryDough;
+
+		public static int Pear => (int)_ItemReferences.Pear;
+
+		public static int PoachedPearPoached => (int)_ItemReferences.PoachedPearPoached;
+
+		public static int PoachedPearCooked => (int)_ItemReferences.PoachedPearCooked;
+
+		public static int PoachedPearUncooked => (int)_ItemReferences.PoachedPearUncooked;
+
+		public static int RoastingTrayBrusselSproutsCooked => (int)_ItemReferences.RoastingTrayBrusselSproutsCooked;
+
+		public static int RoastingTrayBrusselSproutsRaw => (int)_ItemReferences.RoastingTrayBrusselSproutsRaw;
+
+		public static int RoastingTrayBurned => (int)_ItemReferences.RoastingTrayBurned;
+
+		public static int RoastingTrayParsnipCooked => (int)_ItemReferences.RoastingTrayParsnipCooked;
+
+		public static int RoastingTrayParsnipsRaw => (int)_ItemReferences.RoastingTrayParsnipsRaw;
+
+		public static int RoastingTray => (int)_ItemReferences.RoastingTray;
+
+		public static int ServedSoupParsnip => (int)_ItemReferences.ServedSoupParsnip;
+
+		public static int SoupChoppedParsnipRaw => (int)_ItemReferences.SoupChoppedParsnipRaw;
+
+		public static int SoupParsnipCooked => (int)_ItemReferences.SoupParsnipCooked;
+
+		public static int SoupParsnipRaw => (int)_ItemReferences.SoupParsnipRaw;
+
+		public static int StickyToffeeBaked => (int)_ItemReferences.StickyToffeeBaked;
+
+		public static int StickyToffeeBatterTray => (int)_ItemReferences.StickyToffeeBatterTray;
+
+		public static int StickyToffeeMixedIngredient => (int)_ItemReferences.StickyToffeeMixedIngredient;
+
+		public static int StickyToffeeMixed => (int)_ItemReferences.StickyToffeeMixed;
+
+		public static int StickyToffeeTrayFinished => (int)_ItemReferences.StickyToffeeTrayFinished;
+
+		public static int StickyToffeeUnmixed => (int)_ItemReferences.StickyToffeeUnmixed;
+
+		public static int StickyToffeePuddingPortion => (int)_ItemReferences.StickyToffeePuddingPortion;
+
+		public static int StrawberryTrifleFinished => (int)_ItemReferences.StrawberryTrifleFinished;
+
+		public static int StrawberryTrifleLayer1 => (int)_ItemReferences.StrawberryTrifleLayer1;
+
+		public static int StrawberryTrifleLayer2 => (int)_ItemReferences.StrawberryTrifleLayer2;
+
+		public static int StrawberryTrifleLayer3 => (int)_ItemReferences.StrawberryTrifleLayer3;
+
+		public static int StrawberryTrifleLayers => (int)_ItemReferences.StrawberryTrifleLayers;
+
+		public static int ToffeeCooked => (int)_ItemReferences.ToffeeCooked;
+
+		public static int ToffeeServing => (int)_ItemReferences.ToffeeServing;
+
+		public static int ToffeeRaw => (int)_ItemReferences.ToffeeRaw;
+
+		public static int TreacleTin => (int)_ItemReferences.TreacleTin;
+
+		public static int WhippedCreamMixed => (int)_ItemReferences.WhippedCreamMixed;
+
+		public static int WhippedCreamUnmixed => (int)_ItemReferences.WhippedCreamUnmixed;
+
+		public static int WhippedCream => (int)_ItemReferences.WhippedCream;
+
+		public static int YorkshireBatterTray => (int)_ItemReferences.YorkshireBatterTray;
+
+		public static int YorkshireCooked => (int)_ItemReferences.YorkshireCooked;
+
+		public static int YorkshireOiledTray => (int)_ItemReferences.YorkshireOiledTray;
+
+		public static int YorkshireBowlMixedIngredient => (int)_ItemReferences.YorkshireBowlMixedIngredient;
+
+		public static int YorkshireBowlMixed => (int)_ItemReferences.YorkshireBowlMixed;
+
+		public static int YorkshireBowlUnmixed => (int)_ItemReferences.YorkshireBowlUnmixed;
+
+		public static int YorkshirePortion => (int)_ItemReferences.YorkshirePortion;
+
+		public static int YorkshireTrayBurned => (int)_ItemReferences.YorkshireTrayBurned;
+
 		public static int Plant => (int)_ItemReferences.Plant;
 
 		public static int Seedling => (int)_ItemReferences.Seedling;
@@ -4287,6 +4617,132 @@ namespace KitchenLib.References
 
 		SpaghettiUncooked = -452280071,
 
+		BeefCooked = 1155873924,
+
+		BeefRaw = -1683868697,
+
+		BeefWellingtonCooked = 308225594,
+
+		BeefWellingtonPlated = 161461862,
+
+		BeefWellingtonPortion = -5035543,
+
+		BeefWellingtonUncooked = 676057651,
+
+		BeefWellingtonUnkneaded = -483760330,
+
+		BrusselSproutsChopped = 892621612,
+
+		BrusselSproutsCooked = 1462956808,
+
+		BrusselSproutsRaw = 245646070,
+
+		GravyBoatEmpty = 917493319,
+
+		GravyBoatFilled = -1318333229,
+
+		HorseradishChopped = 1532507645,
+
+		HorseradishRaw = -36620538,
+
+		ParsnipsChopped = 916392018,
+
+		ParsnipsCooked = -804100621,
+
+		ParsnipsRaw = -1292421471,
+
+		PastryBowlMixed = -238088427,
+
+		PastryBowlUnmixed = 1196041327,
+
+		PastryDoughMushroom = -89994209,
+
+		PastryDoughKneaded = 2058373148,
+
+		PastryDough = 1111192904,
+
+		Pear = -436951442,
+
+		PoachedPearPoached = -546071096,
+
+		PoachedPearCooked = 200210312,
+
+		PoachedPearUncooked = 2018954809,
+
+		RoastingTrayBrusselSproutsCooked = 1394101305,
+
+		RoastingTrayBrusselSproutsRaw = -697043278,
+
+		RoastingTrayBurned = 1332554841,
+
+		RoastingTrayParsnipCooked = 228300391,
+
+		RoastingTrayParsnipsRaw = 1375760786,
+
+		RoastingTray = -2033676398,
+
+		ServedSoupParsnip = 839521437,
+
+		SoupChoppedParsnipRaw = 2131506725,
+
+		SoupParsnipCooked = 355452977,
+
+		SoupParsnipRaw = 1801271831,
+
+		StickyToffeeBaked = 2038694507,
+
+		StickyToffeeBatterTray = 568987388,
+
+		StickyToffeeMixedIngredient = 1503045583,
+
+		StickyToffeeMixed = 1473223205,
+
+		StickyToffeeTrayFinished = -768498502,
+
+		StickyToffeeUnmixed = -1931477267,
+
+		StickyToffeePuddingPortion = -276001645,
+
+		StrawberryTrifleFinished = -2046446910,
+
+		StrawberryTrifleLayer1 = 1528473827,
+
+		StrawberryTrifleLayer2 = -294733423,
+
+		StrawberryTrifleLayer3 = -1294679207,
+
+		StrawberryTrifleLayers = -993968531,
+
+		ToffeeCooked = -268432342,
+
+		ToffeeServing = 1884978988,
+
+		ToffeeRaw = -466875407,
+
+		TreacleTin = 1886457527,
+
+		WhippedCreamMixed = -1073800415,
+
+		WhippedCreamUnmixed = -1302928474,
+
+		WhippedCream = -1799588933,
+
+		YorkshireBatterTray = -809282812,
+
+		YorkshireCooked = 620501602,
+
+		YorkshireOiledTray = 1166295464,
+
+		YorkshireBowlMixedIngredient = -276671145,
+
+		YorkshireBowlMixed = -839597046,
+
+		YorkshireBowlUnmixed = 1190277393,
+
+		YorkshirePortion = 680795266,
+
+		YorkshireTrayBurned = 161101065,
+
 		Plant = -589472936,
 
 		Seedling = -811593943,
@@ -4638,6 +5094,60 @@ namespace KitchenLib.References
 
 		public static int SpaghettiUncooked => (int)_ItemGroupReferences.SpaghettiUncooked;
 
+		public static int BeefWellingtonPlated => (int)_ItemGroupReferences.BeefWellingtonPlated;
+
+		public static int BeefWellingtonUnkneaded => (int)_ItemGroupReferences.BeefWellingtonUnkneaded;
+
+		public static int GravyBoatFilled => (int)_ItemGroupReferences.GravyBoatFilled;
+
+		public static int PastryBowlUnmixed => (int)_ItemGroupReferences.PastryBowlUnmixed;
+
+		public static int PastryDoughMushroom => (int)_ItemGroupReferences.PastryDoughMushroom;
+
+		public static int PoachedPearCooked => (int)_ItemGroupReferences.PoachedPearCooked;
+
+		public static int PoachedPearUncooked => (int)_ItemGroupReferences.PoachedPearUncooked;
+
+		public static int RoastingTrayBrusselSproutsCooked => (int)_ItemGroupReferences.RoastingTrayBrusselSproutsCooked;
+
+		public static int RoastingTrayBrusselSproutsRaw => (int)_ItemGroupReferences.RoastingTrayBrusselSproutsRaw;
+
+		public static int RoastingTrayParsnipCooked => (int)_ItemGroupReferences.RoastingTrayParsnipCooked;
+
+		public static int RoastingTrayParsnipsRaw => (int)_ItemGroupReferences.RoastingTrayParsnipsRaw;
+
+		public static int SoupChoppedParsnipRaw => (int)_ItemGroupReferences.SoupChoppedParsnipRaw;
+
+		public static int SoupParsnipRaw => (int)_ItemGroupReferences.SoupParsnipRaw;
+
+		public static int StickyToffeeBaked => (int)_ItemGroupReferences.StickyToffeeBaked;
+
+		public static int StickyToffeeBatterTray => (int)_ItemGroupReferences.StickyToffeeBatterTray;
+
+		public static int StickyToffeeTrayFinished => (int)_ItemGroupReferences.StickyToffeeTrayFinished;
+
+		public static int StickyToffeeUnmixed => (int)_ItemGroupReferences.StickyToffeeUnmixed;
+
+		public static int StrawberryTrifleFinished => (int)_ItemGroupReferences.StrawberryTrifleFinished;
+
+		public static int StrawberryTrifleLayer1 => (int)_ItemGroupReferences.StrawberryTrifleLayer1;
+
+		public static int StrawberryTrifleLayer2 => (int)_ItemGroupReferences.StrawberryTrifleLayer2;
+
+		public static int StrawberryTrifleLayer3 => (int)_ItemGroupReferences.StrawberryTrifleLayer3;
+
+		public static int ToffeeRaw => (int)_ItemGroupReferences.ToffeeRaw;
+
+		public static int WhippedCreamUnmixed => (int)_ItemGroupReferences.WhippedCreamUnmixed;
+
+		public static int YorkshireBatterTray => (int)_ItemGroupReferences.YorkshireBatterTray;
+
+		public static int YorkshireCooked => (int)_ItemGroupReferences.YorkshireCooked;
+
+		public static int YorkshireOiledTray => (int)_ItemGroupReferences.YorkshireOiledTray;
+
+		public static int YorkshireBowlUnmixed => (int)_ItemGroupReferences.YorkshireBowlUnmixed;
+
 		public static int FajitaSteakCooked => (int)_ItemGroupReferences.FajitaSteakCooked;
 
 		public static int FajitaSteakCooled => (int)_ItemGroupReferences.FajitaSteakCooled;
@@ -4927,6 +5437,60 @@ namespace KitchenLib.References
 
 		SpaghettiUncooked = -452280071,
 
+		BeefWellingtonPlated = 161461862,
+
+		BeefWellingtonUnkneaded = -483760330,
+
+		GravyBoatFilled = -1318333229,
+
+		PastryBowlUnmixed = 1196041327,
+
+		PastryDoughMushroom = -89994209,
+
+		PoachedPearCooked = 200210312,
+
+		PoachedPearUncooked = 2018954809,
+
+		RoastingTrayBrusselSproutsCooked = 1394101305,
+
+		RoastingTrayBrusselSproutsRaw = -697043278,
+
+		RoastingTrayParsnipCooked = 228300391,
+
+		RoastingTrayParsnipsRaw = 1375760786,
+
+		SoupChoppedParsnipRaw = 2131506725,
+
+		SoupParsnipRaw = 1801271831,
+
+		StickyToffeeBaked = 2038694507,
+
+		StickyToffeeBatterTray = 568987388,
+
+		StickyToffeeTrayFinished = -768498502,
+
+		StickyToffeeUnmixed = -1931477267,
+
+		StrawberryTrifleFinished = -2046446910,
+
+		StrawberryTrifleLayer1 = 1528473827,
+
+		StrawberryTrifleLayer2 = -294733423,
+
+		StrawberryTrifleLayer3 = -1294679207,
+
+		ToffeeRaw = -466875407,
+
+		WhippedCreamUnmixed = -1302928474,
+
+		YorkshireBatterTray = -809282812,
+
+		YorkshireCooked = 620501602,
+
+		YorkshireOiledTray = 1166295464,
+
+		YorkshireBowlUnmixed = 1190277393,
+
 		FajitaSteakCooked = 1122662087,
 
 		FajitaSteakCooled = -942758897,
@@ -4984,6 +5548,8 @@ namespace KitchenLib.References
 
 		public static int WitchLayout => (int)_LayoutProfileReferences.WitchLayout;
 
+		public static int UptonLayout => (int)_LayoutProfileReferences.UptonLayout;
+
 		public static int BanquetLayout => (int)_LayoutProfileReferences.BanquetLayout;
 
 		public static int BasicLayout => (int)_LayoutProfileReferences.BasicLayout;
@@ -5012,6 +5578,8 @@ namespace KitchenLib.References
 		BakeryLayout = 206333080,
 
 		WitchLayout = 394042671,
+
+		UptonLayout = 724701224,
 
 		BanquetLayout = -921257357,
 
@@ -5070,6 +5638,12 @@ namespace KitchenLib.References
 
 		public static int WitchCards => (int)_ModularUnlockPackReferences.WitchCards;
 
+		public static int UptonCardsMains => (int)_ModularUnlockPackReferences.UptonCardsMains;
+
+		public static int UptonCardsSides => (int)_ModularUnlockPackReferences.UptonCardsSides;
+
+		public static int UptonThemeonDay5 => (int)_ModularUnlockPackReferences.UptonThemeonDay5;
+
 		public static int HeatFoodCardAfterDay2Pack => (int)_ModularUnlockPackReferences.HeatFoodCardAfterDay2Pack;
 
 		public static int HeatStarterOrDessertPack => (int)_ModularUnlockPackReferences.HeatStarterOrDessertPack;
@@ -5102,6 +5676,12 @@ namespace KitchenLib.References
 		JuneCards = 138545119,
 
 		WitchCards = -789810137,
+
+		UptonCardsMains = -48268678,
+
+		UptonCardsSides = 26875866,
+
+		UptonThemeonDay5 = 506141964,
 
 		HeatFoodCardAfterDay2Pack = -1759859435,
 
@@ -5267,6 +5847,38 @@ namespace KitchenLib.References
 		public static int VisorHat => (int)_PlayerCosmeticReferences.VisorHat;
 
 		public static int WitchChef => (int)_PlayerCosmeticReferences.WitchChef;
+
+		public static int AstronautChef => (int)_PlayerCosmeticReferences.AstronautChef;
+
+		public static int BardChef => (int)_PlayerCosmeticReferences.BardChef;
+
+		public static int DiverChef => (int)_PlayerCosmeticReferences.DiverChef;
+
+		public static int KnightChef => (int)_PlayerCosmeticReferences.KnightChef;
+
+		public static int MaidenChef => (int)_PlayerCosmeticReferences.MaidenChef;
+
+		public static int MushroomChef => (int)_PlayerCosmeticReferences.MushroomChef;
+
+		public static int NoirChef => (int)_PlayerCosmeticReferences.NoirChef;
+
+		public static int ButlerChef => (int)_PlayerCosmeticReferences.ButlerChef;
+
+		public static int DinnerDressChefBlue => (int)_PlayerCosmeticReferences.DinnerDressChefBlue;
+
+		public static int DinnerDressChefEmerald => (int)_PlayerCosmeticReferences.DinnerDressChefEmerald;
+
+		public static int DinnerDressChef => (int)_PlayerCosmeticReferences.DinnerDressChef;
+
+		public static int DinnerSuitChefCustomerWeight1 => (int)_PlayerCosmeticReferences.DinnerSuitChefCustomerWeight1;
+
+		public static int DinnerSuitChefCustomerWeight2 => (int)_PlayerCosmeticReferences.DinnerSuitChefCustomerWeight2;
+
+		public static int DinnerSuitChef => (int)_PlayerCosmeticReferences.DinnerSuitChef;
+
+		public static int KitchenBoyChef => (int)_PlayerCosmeticReferences.KitchenBoyChef;
+
+		public static int MaidChef => (int)_PlayerCosmeticReferences.MaidChef;
 
 		public static int FireHat => (int)_PlayerCosmeticReferences.FireHat;
 
@@ -5462,6 +6074,38 @@ namespace KitchenLib.References
 		VisorHat = 1538718644,
 
 		WitchChef = 1685032362,
+
+		AstronautChef = 20631900,
+
+		BardChef = 1478304777,
+
+		DiverChef = -950136670,
+
+		KnightChef = 1276107593,
+
+		MaidenChef = -2014073698,
+
+		MushroomChef = 1350673715,
+
+		NoirChef = -314825965,
+
+		ButlerChef = 347397374,
+
+		DinnerDressChefBlue = -1096071248,
+
+		DinnerDressChefEmerald = -231265133,
+
+		DinnerDressChef = -1453259784,
+
+		DinnerSuitChefCustomerWeight1 = -1483632753,
+
+		DinnerSuitChefCustomerWeight2 = 366084176,
+
+		DinnerSuitChef = -166372579,
+
+		KitchenBoyChef = 1121511563,
+
+		MaidChef = 1159932553,
 
 		FireHat = -700022710,
 
@@ -5960,6 +6604,28 @@ namespace KitchenLib.References
 
 		public static int PomodoroTraditional => (int)_UnlockReferences.PomodoroTraditional;
 
+		public static int BeefWellingtonBase => (int)_UnlockReferences.BeefWellingtonBase;
+
+		public static int BrusselSproutsSide => (int)_UnlockReferences.BrusselSproutsSide;
+
+		public static int ExtraGravyExtra => (int)_UnlockReferences.ExtraGravyExtra;
+
+		public static int HorseradishExtra => (int)_UnlockReferences.HorseradishExtra;
+
+		public static int ParsnipSoup => (int)_UnlockReferences.ParsnipSoup;
+
+		public static int ParsnipsSide => (int)_UnlockReferences.ParsnipsSide;
+
+		public static int PoachedPearDessert => (int)_UnlockReferences.PoachedPearDessert;
+
+		public static int StickyToffeePuddingDessert => (int)_UnlockReferences.StickyToffeePuddingDessert;
+
+		public static int StrawberryTrifleDessert => (int)_UnlockReferences.StrawberryTrifleDessert;
+
+		public static int YorkshirePuddingSide => (int)_UnlockReferences.YorkshirePuddingSide;
+
+		public static int UptonCard => (int)_UnlockReferences.UptonCard;
+
 		public static int ChillEasy1 => (int)_UnlockReferences.ChillEasy1;
 
 		public static int ChillEasy2 => (int)_UnlockReferences.ChillEasy2;
@@ -6117,6 +6783,8 @@ namespace KitchenLib.References
 		public static int Exclusive => (int)_UnlockReferences.Exclusive;
 
 		public static int Formal => (int)_UnlockReferences.Formal;
+
+		public static int UptonThemeRefined => (int)_UnlockReferences.UptonThemeRefined;
 
 		public static int FranchiseNewDish0 => (int)_UnlockReferences.FranchiseNewDish0;
 
@@ -6485,6 +7153,28 @@ namespace KitchenLib.References
 
 		PomodoroTraditional = 1411587046,
 
+		BeefWellingtonBase = 330865089,
+
+		BrusselSproutsSide = 509698083,
+
+		ExtraGravyExtra = 50572378,
+
+		HorseradishExtra = -154288300,
+
+		ParsnipSoup = -748153238,
+
+		ParsnipsSide = 489625163,
+
+		PoachedPearDessert = 527730590,
+
+		StickyToffeePuddingDessert = 1949143515,
+
+		StrawberryTrifleDessert = 284612652,
+
+		YorkshirePuddingSide = 1993353331,
+
+		UptonCard = -1863298880,
+
 		ChillEasy1 = -1889522844,
 
 		ChillEasy2 = -1542554250,
@@ -6642,6 +7332,8 @@ namespace KitchenLib.References
 		Exclusive = -1323758054,
 
 		Formal = -1641333859,
+
+		UptonThemeRefined = 378288802,
 
 		FranchiseNewDish0 = 409052852,
 
@@ -6808,6 +7500,8 @@ namespace KitchenLib.References
 
 		public static int WitchHutMode => (int)_UnlockCardReferences.WitchHutMode;
 
+		public static int UptonCard => (int)_UnlockCardReferences.UptonCard;
+
 		public static int ChillEasy1 => (int)_UnlockCardReferences.ChillEasy1;
 
 		public static int ChillEasy2 => (int)_UnlockCardReferences.ChillEasy2;
@@ -6911,6 +7605,8 @@ namespace KitchenLib.References
 		public static int Exclusive => (int)_UnlockCardReferences.Exclusive;
 
 		public static int Formal => (int)_UnlockCardReferences.Formal;
+
+		public static int UptonThemeRefined => (int)_UnlockCardReferences.UptonThemeRefined;
 
 		public static int FranchiseNewDish0 => (int)_UnlockCardReferences.FranchiseNewDish0;
 
@@ -7077,6 +7773,8 @@ namespace KitchenLib.References
 
 		WitchHutMode = -192521877,
 
+		UptonCard = -1863298880,
+
 		ChillEasy1 = -1889522844,
 
 		ChillEasy2 = -1542554250,
@@ -7180,6 +7878,8 @@ namespace KitchenLib.References
 		Exclusive = -1323758054,
 
 		Formal = -1641333859,
+
+		UptonThemeRefined = 378288802,
 
 		FranchiseNewDish0 = 409052852,
 
@@ -7294,6 +7994,14 @@ namespace KitchenLib.References
 
 		public static int WitchCards => (int)_UnlockPackReferences.WitchCards;
 
+		public static int UptonCardPack => (int)_UnlockPackReferences.UptonCardPack;
+
+		public static int UptonCardsMains => (int)_UnlockPackReferences.UptonCardsMains;
+
+		public static int UptonCardsSides => (int)_UnlockPackReferences.UptonCardsSides;
+
+		public static int UptonThemeonDay5 => (int)_UnlockPackReferences.UptonThemeonDay5;
+
 		public static int HeatFoodCardAfterDay2Pack => (int)_UnlockPackReferences.HeatFoodCardAfterDay2Pack;
 
 		public static int HeatStarterOrDessertPack => (int)_UnlockPackReferences.HeatStarterOrDessertPack;
@@ -7346,6 +8054,14 @@ namespace KitchenLib.References
 		WitchCardPack = -37697044,
 
 		WitchCards = -789810137,
+
+		UptonCardPack = 2029293964,
+
+		UptonCardsMains = -48268678,
+
+		UptonCardsSides = 26875866,
+
+		UptonThemeonDay5 = 506141964,
 
 		HeatFoodCardAfterDay2Pack = -1759859435,
 
@@ -7436,6 +8152,8 @@ namespace KitchenLib.References
 
 		public static int HalloweenWithCards => (int)_RestaurantSettingReferences.HalloweenWithCards;
 
+		public static int UptonSetting => (int)_RestaurantSettingReferences.UptonSetting;
+
 		public static int BanquetSetting => (int)_RestaurantSettingReferences.BanquetSetting;
 
 		public static int ChristmasBanquetSetting => (int)_RestaurantSettingReferences.ChristmasBanquetSetting;
@@ -7468,6 +8186,8 @@ namespace KitchenLib.References
 		WitchHut2310 = 424841351,
 
 		HalloweenWithCards = 726229627,
+
+		UptonSetting = 1997966387,
 
 		BanquetSetting = 206822591,
 

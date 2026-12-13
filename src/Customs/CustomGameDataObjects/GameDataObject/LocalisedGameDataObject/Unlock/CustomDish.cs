@@ -28,6 +28,8 @@ namespace KitchenLib.Customs
 		public virtual List<RestaurantStatus> AddsStatuses { get; protected set; } = new();
 		public virtual List<string> StartingNameSet { get; protected set; } = new();
 		public virtual HeatLevels HeatOverride { get; protected set; }
+		public virtual HashSet<Item> ProvidePerCustomer { get; protected set; } = new();
+		public virtual int ProvidePerCustomerShareCount { get; protected set; }
 		public virtual HashSet<Item> MinimumIngredients { get; protected set; } = new();
 		public virtual HashSet<Process> RequiredProcesses { get; protected set; } = new();
 		public virtual HashSet<Item> BlockProviders { get; protected set; } = new();
@@ -71,6 +73,8 @@ namespace KitchenLib.Customs
 			OverrideVariable(dish, "IngredientsUnlocks", IngredientsUnlocks);
 			OverrideVariable(dish, "ExtraOrderUnlocks", ExtraOrderUnlocks);
 			OverrideVariable(dish, "HeatOverride", HeatOverride);
+			OverrideVariable(dish, "ProvidePerCustomer", ProvidePerCustomer);
+			OverrideVariable(dish, "ProvidePerCustomerShareCount", ProvidePerCustomerShareCount);
 			OverrideVariable(dish, "MinimumIngredients", MinimumIngredients);
 			OverrideVariable(dish, "RequiredProcesses", RequiredProcesses);
 			OverrideVariable(dish, "BlockProviders", BlockProviders);

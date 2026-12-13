@@ -39,6 +39,7 @@ namespace KitchenLib.Customs
 		public virtual RarityTier RarityTier { get; protected set; }
 		public virtual PriceTier PriceTier { get; protected set; } = PriceTier.Medium;
 		public virtual ShopRequirementFilter ShopRequirementFilter { get; protected set; }
+		public virtual List<Appliance> BlockedByAppliance { get; protected set; } = new();
 		public virtual List<Appliance> RequiresForShop { get; protected set; } = new();
 		public virtual List<Process> RequiresProcessForShop { get; protected set; } = new();
 		public virtual List<Item> RequiresIngredientForShop { get; protected set; } = new();
@@ -181,6 +182,7 @@ namespace KitchenLib.Customs
 			OverrideVariable(appliance, "RarityTier", RarityTier);
 			OverrideVariable(appliance, "PriceTier", PriceTier);
 			OverrideVariable(appliance, "ShopRequirementFilter", ShopRequirementFilter);
+			OverrideVariable(appliance, "BlockedByAppliance", BlockedByAppliance);
 			OverrideVariable(appliance, "RequiresPhaseForShop", RequiresPhaseForShop);
 			OverrideVariable(appliance, "StapleWhenMissing", StapleWhenMissing);
 			OverrideVariable(appliance, "SellOnlyAsDuplicate", SellOnlyAsDuplicate);
