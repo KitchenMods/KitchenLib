@@ -40,6 +40,7 @@ namespace KitchenLib.Customs
 		public virtual List<Item> NeedsIngredients { get; protected set; } = new();
 		public virtual Item SplitSubItem { get; protected set; }
 		public virtual int SplitCount { get; protected set; }
+		public virtual int SplitStartAmount { get; protected set; }
 		public virtual float SplitSpeed { get; protected set; } = 1f;
 		public virtual List<Item> SplitDepletedItems { get; protected set; } = new();
 		public virtual bool AllowSplitMerging { get; protected set; }
@@ -48,6 +49,7 @@ namespace KitchenLib.Customs
 		public virtual Item SplitByComponentsHolder { get; protected set; }
 		public virtual Item SplitByComponentsWrapper { get; protected set; }
 		public virtual bool SplitByCopying { get; protected set; }
+		public virtual bool MaintainSplitCountWhenCreated { get; protected set; }
 		public virtual Item RefuseSplitWith { get; protected set; }
 		public virtual bool HasImplicitlyModifiedComponents { get; protected set; }
 		public virtual Item DisposesTo { get; protected set; }
@@ -94,11 +96,13 @@ namespace KitchenLib.Customs
 			OverrideVariable(item, "RepeatOrderMax", RepeatOrderMax);
 			OverrideVariable(item, "CanBeOrderedPiecemeal", CanBeOrderedPiecemeal);
 			OverrideVariable(item, "SplitCount", SplitCount);
+			OverrideVariable(item, "SplitStartAmount", SplitStartAmount);
 			OverrideVariable(item, "SplitSpeed", SplitSpeed);
 			OverrideVariable(item, "AllowSplitMerging", AllowSplitMerging);
 			OverrideVariable(item, "PreventExplicitSplit", PreventExplicitSplit);
 			OverrideVariable(item, "SplitByComponents", SplitByComponents);
 			OverrideVariable(item, "SplitByCopying", SplitByCopying);
+			OverrideVariable(item, "MaintainSplitCountWhenCreated", MaintainSplitCountWhenCreated);
 			OverrideVariable(item, "HasImplicitlyModifiedComponents", HasImplicitlyModifiedComponents);
 			OverrideVariable(item, "IsIndisposable", IsIndisposable);
 			OverrideVariable(item, "IsSinkDisposable", IsSinkDisposable);
